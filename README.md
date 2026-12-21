@@ -40,13 +40,13 @@ Hello, a fellow student, like myself, you are probably having a hard time focusi
 
 ## STEPS TO REPLICATE
 
- 1. Order the pcb from pcbway or any other supplier with the gerber file
+ 1. Order the pcb from pcbway or any other supplier with the [gerber file](pcb/Gerber_flopperv2-pcb_PCB_flopperv2-pcb_2026-12-21.zip)
     (order in black.)
     
- 2. Order all of the components in the BOM
- 3. Solder all of the components
- 4. Assemble the 3d printed parts of the design (good luck)
- 5. flash the firmware
+ 2. Order all of the components in the [BOM](#bill-of-materials)
+ 3. [Solder all of the components](pcb/info.md)
+ 4. [Assemble the 3d printed parts](docs/assembly.md) of the design (good luck)
+ 5. flash the firmware (coming soon)
 
 ## Bill of materials
 
