@@ -2,6 +2,10 @@
 
 ![Six printed parts from the Fusion assembly](../docs/parts.png)
 
+[Rotating shell](turnpart.stl) · [Display carrier](top.stl) · [Encoder gear](innergear.stl) · [Switch bridge](Button%20Bridge.stl) · [Housing](upperbottom.stl) · [Cover](bottom.stl)
+
+[STEP assembly](flopper%20V2.step) · [Fusion archive](flopper%20V2.f3z)
+
 The names match Fusion. Each part is scaled separately here so you can see the teeth and switch seats.
 
 - **F bottom** closes the case. Line up the USB-C opening in **F upperbottom** before fastening it.

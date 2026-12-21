@@ -5,7 +5,7 @@ Flipper is a USB-powered study timer prototype built around an ESP32-S3 SuperMin
 [Parts list](../README.md#bill-of-materials) · [Case parts](../CAD/cad.md) · [PCB files](../pcb/info.md)
 
 > **Build status**
-> This guide uses the December 21 PCB and the Fusion model. The assembly sequence still needs a physical test. Gerbers are in the PCB folder. The full print files and firmware are not in this repo yet. Keep the LiPo disconnected. Charging and protection are unverified.
+> This guide uses the December 21 PCB and the Fusion model. The assembly sequence still needs a physical test. Gerbers are in the PCB folder. The [six rigid parts](../CAD/cad.md) are available. Firmware and the TPU ring file are still missing. Keep the LiPo disconnected. Charging and protection are unverified.
 
 ## 1. Prepare the parts
 
