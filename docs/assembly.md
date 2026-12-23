@@ -5,7 +5,7 @@ Flipper is a USB-powered study timer prototype built around an ESP32-S3 SuperMin
 [Parts list](../README.md#bill-of-materials) · [Case parts](../CAD/cad.md) · [PCB files](../pcb/info.md)
 
 > **Build status**
-> This guide uses the December 21 PCB and the Fusion model. The assembly sequence still needs a physical test. Gerbers are in the PCB folder. The [six rigid parts](../CAD/cad.md) are available. Firmware and the TPU ring file are still missing. Keep the LiPo disconnected. Charging and protection are unverified.
+> This guide uses the December 21 PCB and the Fusion model. The assembly sequence still needs a physical test. Gerbers are in the PCB folder. The [six rigid parts](../CAD/cad.md) are available. See the [firmware](../firmware/Flipper/Flipper.ino). The optional TPU ring is not included. Keep the LiPo disconnected. Charging and protection are unverified.
 
 ## 1. Prepare the parts
 
@@ -82,13 +82,13 @@ Follow PCB pad numbers and module labels. S1 and S2 numbers below refer to physi
 1. With USB disconnected, fit the ESP32 in the verified orientation. Keep the display and motor disconnected for the first voltage check.
 2. Connect USB. Set the multimeter to DC volts and use S2 pad 2 as ground. Expect approximately 3.3 V at H1 pin 1 and 3.0 V at U1 pin 3. Disconnect power and inspect the board if either reading is unexpected.
 3. Unplug USB before connecting the verified display and buttons.
-4. Obtain the firmware for this PCB revision. Check its display, encoder, button and motor pin assignments against the board. Use the board target, library versions and upload instructions supplied with that release. This package has no verified build command or binary.
+4. Obtain the firmware for this PCB revision. Check its display, encoder, button and motor pin assignments against the board. Use the board target, library versions and upload instructions supplied with that release. See [Arduino setup](../README.md#steps-to-replicate).
 5. Reconnect the USB data cable, select the device port in the firmware tool and upload. Keep the case open for the checks below.
 
 | Test | Expected result |
 | --- | --- |
 | External buttons | With internal pull-ups enabled, each input reads HIGH at rest and LOW when pressed. |
-| Encoder | Turning left and right produces opposite directions. The shaft switch registers separately. |
+| Encoder | Turning left and right produces opposite directions. The shaft switch and external buttons share one action in this sketch. |
 | Display | The test screen appears with the expected orientation when the backlight is correctly configured. |
 | Motor | After verifying compatibility, power down, connect H3, restart and run a brief vibration test. The ESP32 should stay running. |
 

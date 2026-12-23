@@ -1,6 +1,6 @@
 # Flipper PCB
 
-The board files still say Flopper V2. These three files are from the same December 21 revision.
+The board files still say Flopper V2. These files are from the same December 21 revision.
 
 - [Gerber ZIP for fabrication](Gerber_flopperv2-pcb_PCB_flopperv2-pcb_2026-12-21.zip)
 - [EasyEDA board source](PCB_PCB_flopperv2-pcb_2026-12-21.json)
@@ -13,3 +13,5 @@ Hold the board with H1 at the top. Square markers indicate pad 1 on numbered foo
 H2 and H5 are the two external button inputs. The encoder has a separate push switch. Multiple buttons sharing an input trigger the same action. Check the switch layout before ordering.
 
 [Wiring and first power-up](../docs/assembly.md#4-wire-the-controls-and-display)
+
+[Editable schematic](SCH_flopperv2-pcb_2026-12-21.json)

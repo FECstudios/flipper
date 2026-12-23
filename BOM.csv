@@ -1,0 +1,26 @@
+﻿Build qty,Part,Specification,Reference,Source,Currency,Listed price,Billed units,Line cost,Notes
+1,Custom PCB,Flopper V2,PCB,https://spifab.com/pcb-fiyat,USD,14.99,1,14.99,5-board batch up to 100 mm. Confirm fab quote
+1,Microcontroller,ESP32-S3 SuperMini,ESP,https://www.robo90.com/esp32-s3-super-mini-wifi-bluetooth-modulu,TRY,415.55,1,415.55,Transfer price. Match actual module pins
+1,Round color display,"GC9A01, 1.28″, 240 × 240 px, 7-pin (verify pin order)",LCD,https://www.robodunya.com/gc9a01-1.28-240x240-oled-grafik-lcd-ekran-yuvarlak-pcb-5061,TRY,305.76,1,305.76,Confirm 7-pin interface and LED vs CS before buying
+1,Rotary encoder with push switch,EC11E15244G1,SW1,https://www.digikey.com/en/products/detail/alps-alpine/EC11E15244G1/21721550,USD,4.92,1,4.92,Exact MPN. Listed out of stock. Verify shaft fit
+2,Momentary push buttons,"Two external inputs, see note below","H2, H5",https://www.elektromall.com.tr/tact-buton-6x6x5mm-4-pinli-push-buton,TRY,4.91,2,9.82,6x6x5 mm candidate. Check bridge height and count
+1,Vibration motor,Model and current rating to be confirmed,H3,https://www.robodunya.com/saftsiz-titresim-motoru-10x3-mm-157,TRY,28.93,1,28.93,10x3 mm candidate. Verify startup current
+2,Female headers,"ZL262-9SG, 1 × 9","S1, S2",https://www.robottr.com.tr/40-pin-disi-header-robot-tr,TRY,6.46,1,6.46,One 40-pin strip. Cut two sections
+1,Display header,"YXY-PZ2.54-1X7PIN-DIPWZ, 1 × 7",H1,https://www.robottr.com.tr/40-pin-header-erkek-robot-tr,TRY,6.44,1,6.44,One 40-pin strip covers H1-H5 and ESP pins. Check angle
+4,Pin headers,"1 × 2, 2.54 mm pitch",H2–H5,https://www.robottr.com.tr/40-pin-header-erkek-robot-tr,TRY,0,0,0.00,Included with H1 strip
+1,Axial resistor,330 Ω,R1,https://seyyarelektronik.com.tr/urun/330-ohm-1-4-watt-direnc,TRY,0.48,1,0.48,One resistor
+1,Axial resistor,10 kΩ,R3,https://www.makerfabrika.com/1/4-10k-direnc-paketi-10-adet,TRY,5.40,1,5.40,Pack of ten
+2,Ceramic capacitors,100 nF,"C1, C2",https://www.elektrovadi.com/urun/100nf-seramik-kondansator,TRY,2.75,2,5.50,Each
+2,Capacitors,1 µF (verify lead spacing),"C3, C4",https://www.voltaj.net/1uf-50v-kondansator-12x5mm-pmu798,TRY,2.33,2,4.66,Check lead pitch and clearance
+1,NPN transistor,2N2222A (verify pinout),Q1,https://www.karakoyelektronik.com/urun/2n2222a-2222a-40v-800ma-to-92-transistor,TRY,1.69,1,1.69,Verify pinout
+1,Diode,"1N4148-35, DO-35",D1,https://www.karakoyelektronik.com/urun/1n4148,TRY,1.19,1,1.19,DO-35
+1,Voltage regulator,"MCP1700-3002E/TO, 3.0 V",U1,https://www.digikey.com/en/products/detail/microchip-technology/MCP1700-3002E-TO/651116,USD,0.50,1,0.50,Through-hole
+1 set,Printed enclosure and moving parts,PLA,,https://baskihesap.tech/urun/esun-pla-plus-beyaz-1kg,TRY,638.99,0.05,31.95,Estimated 50 g at 1 kg rate. Replace with slicer weight
+1,Non-slip base ring,"TPU, printed in one piece",,https://www.print3d.com.tr/filament-tpu-esnek,TRY,974.47,0.005,4.87,Optional 5 g estimate at 1 kg rate. Ring file missing
+3,Screws,M3 × 6 mm proposed. Check hole depth before ordering.,,https://vidamerkezi.com/m3x6-ysb-vida-beyaz/,TRY,0.46,3,1.38,Check engagement and head type
+1,Optional LiPo battery,"603035, 600 mAh, CAD reference only. Power and charging circuit unverified.",,https://robotikdepo.com/powermaster-603035-37v-600mah-lityum-polimer-pil,TRY,132.29,1,132.29,Optional. Transfer price. No verified charging circuit
+2,Male headers if needed,1x9,ESP,https://www.robottr.com.tr/40-pin-header-erkek-robot-tr,TRY,0,0,0.00,Included with H1 strip
+,USB build,,,,TRY,,,825.21,Add the two currency totals. Excludes shipping and additional taxes.
+,Optional extras,,,,TRY,,,137.16,Add the two currency totals. Excludes shipping and additional taxes.
+,TOTAL,,,,TRY,,,962.37,Add the two currency totals. Excludes shipping and additional taxes.
+,TOTAL,,,,USD,,,20.41,Add the two currency totals. Excludes shipping and additional taxes.
