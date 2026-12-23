@@ -3,9 +3,12 @@
 
 # flipper
 
-Ever picked up your phone to check how long you’ve been studying and somehow ended up scrolling? Yeah, same. We made Flipper so we could leave our phones alone and still keep track of study time and breaks. It’s the second version of [Flopper](https://github.com/FECstudios/flopper/blob/main/README.md).
+Hello, a fellow student, like myself, you are probably having a hard time focusing to your work while using your phone to track the time you work and breaks. To fix this we created Flipper! (a seconds version of [flopper](https://github.com/FECstudios/flopper/blob/main/README.md)) a timer with a small watch like screen where you can:
 
-The whole purple case is the dial. Twist it and the teeth inside turn a smaller gear on the encoder. Press the top to click. The screen sits on a moving carrier so the display cable can stay out of the gears.
+ - View a summary of your important notifications
+ - Track the time you study and have breaks
+ - Have a satisfying gadget to look at
+ - Focus harder with pomodoro and custom exam modes
 
 ## How to use it
 
@@ -44,6 +47,17 @@ Pomodoro alternates focus sessions with 5-minute breaks. Exam, Break and Countdo
 | ![Encoder, regulator and components on the board](docs/pcb-model.png) | ![PCB component references](docs/board.png) |
 
 **Before ordering the display:** H1 expects VCC, GND, RST, DC, MOSI, CLK and LED. The sketch uses no CS. The linked screen listing describes a typical CS pin instead of LED, so its price is a budget reference. Check the actual module labels before buying or wiring it. The encoder footprint takes a bare EC11, not a breakout board.
+
+## Hardware
+
+- Esp32 s3 super mini for compact design
+- LED circular color screen
+- Rotary encoder
+- 4 buttons for satisfying clicking motion
+- Rechargable 600 mah li-po battery
+- TODO: offline and *online* modes
+- vibration motor to really feel those alarms
+- a custom pcb 👀
 
 ## Assembly instructions
 
