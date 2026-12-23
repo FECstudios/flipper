@@ -12,14 +12,10 @@ Hello, a fellow student, like myself, you are probably having a hard time focusi
 
 ## How to use it
 
-- **Click** to start a 25-minute countdown on first boot. Later, a click from home repeats your last mode.
-- **Twist** to browse Exam, Pomodoro, Break, Countdown and Stopwatch. Hold for 3 seconds to start the selected mode. A short click in the menu takes you back.
-- **Hold and twist** to change a duration in 5-minute steps (5–95 minutes). From home this sets a quick countdown. Release, then hold again to start.
-- **Click during a session** to pause or resume. Hold for 3 seconds to stop. The display counts the hold for you.
-
-Pomodoro alternates focus sessions with 5-minute breaks. Exam, Break and Countdown count up after zero so you can see how far you went over. Stopwatch starts at zero.
-
-**Prototype status.** The sketch compiles for ESP32-S3. The assembled hardware still needs testing. This version runs offline over USB. Vibration is disabled by default. Notification filtering, saved session history and daily goals on the poster are plans.
+- **Click** to start a 25 minute countdown on first boot. Later, a click from home repeats your last mode.
+- **Twist** to browse Exam, Pomodoro, Break, Countdown and Stopwatch.
+- **Hold and twist** to change a duration in 5-minute steps (5–95 minutes).
+- **Click during a session** to pause or resume. Hold for 3 seconds to stop.
 
 ## Gallery
 
@@ -36,6 +32,12 @@ Pomodoro alternates focus sessions with 5-minute breaks. Exam, Break and Countdo
     </td>
   </tr>
 </table>
+
+## Zine
+
+[Open the A5 PDF](docs/zine.pdf) · [Original poster](docs/poster.png)
+
+<img src="docs/poster.png" width="460" alt="Flipper poster by Kuzey. Less scrolling, more twisting." />
 
 
 | Assembled CAD render | Inside the dial |
@@ -112,11 +114,7 @@ If your SuperMini comes without soldered pins, add two 1 × 9 male headers to fi
 
 **Switches:** H2 and H5 are external inputs. The encoder also clicks. The sketch treats them as one control. Confirm the physical switch count against the bridge before buying. The optional TPU foot file and a verified battery circuit are still missing.
 
-## Zine
 
-[Open the A5 PDF](docs/zine.pdf) · [Original poster](docs/poster.png)
-
-<img src="docs/poster.png" width="460" alt="Flipper poster by Kuzey. Less scrolling, more twisting." />
 
 ## Credits
 
