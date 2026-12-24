@@ -4,7 +4,7 @@ The board files still say Flopper V2. The EasyEDA Pro export contains both the s
 
 - [EasyEDA Pro project (.epro)](Flipper.epro)
 
-- [Gerber ZIP for fabrication](Gerber_flopperv2-pcb_PCB_flopperv2-pcb_2026-12-21.zip)
+- [Gerber ZIP for fabrication](Gerber_1-PCB_PCB_flopperv2_pcb_2026-12-24.zip)
 - [EasyEDA board source](PCB_PCB_flopperv2-pcb_2026-12-21.json)
 - [Schematic PDF](Schematic_flopperv2-pcb_2026-12-21.pdf)
 
