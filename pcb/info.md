@@ -1,6 +1,8 @@
 # Flipper PCB
 
-The board files still say Flopper V2. These files are from the same December 21 revision.
+The board files still say Flopper V2. The EasyEDA Pro export contains both the schematic and PCB.
+
+- [EasyEDA Pro project (.epro)](Flipper.epro)
 
 - [Gerber ZIP for fabrication](Gerber_flopperv2-pcb_PCB_flopperv2-pcb_2026-12-21.zip)
 - [EasyEDA board source](PCB_PCB_flopperv2-pcb_2026-12-21.json)
